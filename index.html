@@ -254,7 +254,7 @@
                             <i class="bi bi-calendar-event"></i>
                         </div>
                         <div class="stat-info">
-                            <h3 class="stat-number" data-count="1">0</h3>
+                            <h3 class="stat-number" data-count="2">0</h3>
                             <p class="stat-label">Years Professional Experience</p>
                         </div>
                     </div>
@@ -341,18 +341,21 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="projects" class="section">
+    <section id="projects" class="section projects-section">
         <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-subtitle">A selection of my most representative work</p>
+            <div class="section-header projects-section-header" data-aos="fade-up">
+                <h2 class="section-title">Selected Projects</h2>
+                <p class="section-subtitle">Games, tools, and experiments. Choose a category and open any project to see its story and media.</p>
             </div>
 
-            <div class="projects-filter" data-aos="fade-up" data-aos-delay="200">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="games">Games</button>
-                <button class="filter-btn" data-filter="tools">Tools</button>
-                <button class="filter-btn" data-filter="others">Others</button>
+            <div class="projects-toolbar" data-aos="fade-up" data-aos-delay="100">
+                <div class="projects-filter" role="group" aria-label="Filter projects by category">
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">All <span>13</span></button>
+                    <button class="filter-btn" data-filter="games" aria-pressed="false">Games <span>7</span></button>
+                    <button class="filter-btn" data-filter="tools" aria-pressed="false">Tools <span>4</span></button>
+                    <button class="filter-btn" data-filter="others" aria-pressed="false">Others <span>2</span></button>
+                </div>
+                <p class="projects-hint"><i class="bi bi-arrow-down-right"></i> Project links appear over the image</p>
             </div>
 
             <div class="projects-grid" id="projects-grid">

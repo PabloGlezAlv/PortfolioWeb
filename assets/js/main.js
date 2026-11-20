@@ -372,7 +372,7 @@
     class ProjectFilter {
         constructor() {
             this.filterButtons = document.querySelectorAll('.filter-btn');
-            this.projectCards = document.querySelectorAll('.project-card');
+            this.projectCards = document.querySelectorAll('.project-card[data-category]');
             this.activeFilter = 'all';
 
             this.init();
@@ -396,7 +396,9 @@
             this.activeFilter = filter;
 
             this.filterButtons.forEach(button => {
-                button.classList.remove('active');
+                const isActive = button.getAttribute('data-filter') === filter;
+                button.classList.toggle('active', isActive);
+                button.setAttribute('aria-pressed', String(isActive));
             });
 
             const activeButton = document.querySelector(`[data-filter="${filter}"]`);
@@ -411,7 +413,7 @@
                 const shouldShow = filter === 'all' || (categories && categories.includes(filter));
 
                 if (shouldShow) {
-                    card.style.display = 'block';
+                    card.style.display = '';
                     setTimeout(() => {
                         card.style.opacity = '1';
                         card.style.transform = 'translateY(0)';
