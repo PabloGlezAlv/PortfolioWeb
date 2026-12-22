@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Dinosaur Park Story — Godot Park Management Game</title>
+    <meta name="description" content="Dinosaur Park Story is a pixel-art dinosaur park management game for Android and iOS, built in Godot 4 with an AI-assisted workflow.">
+    <meta name="keywords" content="Dinosaur Park Story, Godot, GDScript, mobile game, park management, pixel art, AI workflow">
+    <link href="../favicon.png" rel="icon">
+    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+    <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="../assets/css/style.css" rel="stylesheet">
+    <style>
+        .dino-logo { display: block; width: 100%; margin: 0 auto 24px; max-width: 380px; image-rendering: pixelated; }
+        .dino-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; align-items: start; }
+        .dino-gallery img { width: 100%; border-radius: 10px; image-rendering: pixelated; box-shadow: 0 8px 30px rgba(0,0,0,.35); }
+        .dino-gallery .wide { grid-column: 1 / -1; }
+        .ai-note { border-left: 4px solid var(--primary-color); padding: 14px 18px; background: rgba(255,255,255,.04); border-radius: 6px; }
+    </style>
+</head>
+
+<body>
+    <a href="../index.html#projects" class="back-btn" style="position:fixed;top:20px;left:20px;z-index:999;display:inline-flex;align-items:center;gap:8px;background:#12d640;color:#000;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none;font-family:sans-serif;box-shadow:0 2px 12px rgba(0,0,0,0.3);">&#8592; Back</a>
+
+    <main id="main">
+        <div id="portfolio-details" class="portfolio-details">
+            <div class="container">
+
+                <div class="row">
+                    <div class="col-lg-12 portfolio-info">
+                        <br>
+                        <h2 style="color: var(--primary-color)">Dinosaur Park Story - Park Management Game (2026)</h2>
+                        <ul>
+                            <li><strong>Tech Stack</strong>: Godot 4, GDScript</li>
+                            <li><strong>Platform</strong>: Android (out now), iOS (coming soon)</li>
+                            <li><strong>Store</strong>: <a href="https://play.google.com/store/apps/details?id=com.gapablo.dinosaurparkstory" target="_blank" rel="noopener">Google Play</a></li>
+                            <li><strong>Role</strong>: Game design by me, programming and art made with AI</li>
+                            <li><strong>Status</strong>: Complete, translated into 8 languages</li>
+                        </ul>
+
+                        <h3>About</h3>
+            <img class="dino-logo" src="../assets/img/project/DinosaurParkStory/logo.png" alt="Dinosaur Park Story logo">
+            <p>Start with a muddy plot in a remote reserve and grow it into the world's leading paleontological park. Buy land block by block, draw paths, build enclosures and services, send expeditions to dig up fossils, research new species, and hatch them in the lab. Visitors pay the bills, but your dinosaurs need space, the right diet, company, and safe fences, or things go wrong fast.</p>
+            <p>When the park is running, take your strongest dinosaurs to the colosseum for training fights, hire staff, open a museum, and climb the park ranks to unlock riskier regions.</p>
+
+            <h3>Highlights</h3>
+            <ul>
+                <li>Free-form building on an isometric grid: buy land where you want it and lay out every path, enclosure, and decoration.</li>
+                <li>Expeditions, fossils, research, and breeding all feed back into the park, so every discovery changes what you can build.</li>
+                <li>Dinosaur welfare with visible consequences: stress, hunger, sleep, and enclosure safety change how they behave.</li>
+                <li>Colosseum battles, visitors with their own needs, staff, museum, and a park-rank progression.</li>
+                <li>Mobile-first UI: short 5–10 minute sessions, pause and x1/x2 speed, portrait and landscape.</li>
+                <li>Free to play with ads and optional one-time purchases. No gems, no energy, no subscriptions.</li>
+            </ul>
+
+            <h3>Screenshots</h3>
+            <div class="dino-gallery">
+                <img src="../assets/img/project/DinosaurParkStory/park.png" alt="A grown park with a marine reptile pool, enclosures, and visitor buildings">
+                <img src="../assets/img/project/DinosaurParkStory/build-menu.png" alt="Build menu with land, paths, enclosures, buildings, services, and decoration">
+                <img class="wide" src="../assets/img/project/DinosaurParkStory/colosseum.png" alt="Colosseum training fight between a Carnotaurus and a Ceratosaurus">
+            </div>
+
+            <h3>Built with AI, on purpose</h3>
+            <div class="ai-note">
+                <p>The design is all mine. The programming and the art were made with AI. I built this project to learn how an AI workflow holds up on a full game, not just a prototype.</p>
+                <ul>
+                    <li><strong>Design (me):</strong> concept, game design document, systems, content catalogue, progression, and balance. I review every change in the game.</li>
+                    <li><strong>Programming (AI):</strong> agents write the GDScript in small, reviewable tasks, each with a goal, scope, and acceptance criteria. They're connected to the Godot editor, so they can run, test, and screenshot the game.</li>
+                    <li><strong>Art (AI):</strong> the pixel art is AI-generated, guided by a project-specific art skill so the sprites keep one consistent style. Every asset is checked before it goes in.</li>
+                    <li>Documentation is the shared memory: design decisions, balance notes, and known issues live in the repo so each session starts from the same ground truth.</li>
+                </ul>
+                <p>The result: a complete mobile game, out on Android, built by one person in about a month.</p>
+            </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+</body>
+</html>
